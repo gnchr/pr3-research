@@ -10,5 +10,6 @@
   "warmup_seconds": 5,
   "duration_seconds": 5,
   "pilot_warmup_seconds": 2,
-  "pilot_duration_seconds": 5
+  "pilot_duration_seconds": 5,
+  "p95_limit_ms": 1500
 }

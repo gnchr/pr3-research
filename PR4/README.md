@@ -19,7 +19,7 @@ make experiment
 | `make smoke CONFIG=configs/desktop.json` | Проверка HTTP-контрактов обоих режимов |
 | `make experiment CONFIG=configs/desktop.json` | Локальная серия на небольшом хосте, десять повторов на условие, 3 с прогрева и 5 с замера |
 | `make experiment CONFIG=configs/replication.json` | Повтор локальной серии с новым порядком, по три замера на условие |
-| `make experiment CONFIG=configs/ci.json` | Сквозная техническая проверка с одной I/O-точкой |
+| `make experiment CONFIG=configs/ci.json` | Сквозная техническая проверка с одной I/O-точкой и допустимой задержкой до клиентского тайм-аута |
 | `make analyze SUITE=<идентификатор>` | Повторный расчёт по сохранённой серии |
 | `make down` | Остановка контейнеров этой рабочей копии |
 
