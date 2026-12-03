@@ -1,0 +1,325 @@
+{
+  "uid": "pr4-runs",
+  "title": "ПР4 · Прогоны Java",
+  "schemaVersion": 41,
+  "version": 1,
+  "editable": false,
+  "refresh": "10s",
+  "time": {
+    "from": "now-1h",
+    "to": "now"
+  },
+  "templating": {
+    "list": [
+      {
+        "name": "suite",
+        "type": "query",
+        "label": "Серия",
+        "datasource": {
+          "type": "prometheus",
+          "uid": "pr4-prometheus"
+        },
+        "query": {
+          "query": "label_values(pr4_run_info, suite)",
+          "refId": "PrometheusVariableQueryEditor-VariableQuery"
+        },
+        "definition": "label_values(pr4_run_info, suite)",
+        "refresh": 1,
+        "sort": 2,
+        "includeAll": false,
+        "multi": false
+      },
+      {
+        "name": "phase",
+        "type": "query",
+        "label": "Этап",
+        "datasource": {
+          "type": "prometheus",
+          "uid": "pr4-prometheus"
+        },
+        "query": {
+          "query": "label_values(pr4_run_info{suite=~\"$suite\"}, phase)",
+          "refId": "PrometheusVariableQueryEditor-VariableQuery"
+        },
+        "definition": "label_values(pr4_run_info{suite=~\"$suite\"}, phase)",
+        "refresh": 1,
+        "sort": 1,
+        "includeAll": true,
+        "multi": true,
+        "allValue": ".*",
+        "current": {
+          "text": "All",
+          "value": "$__all",
+          "selected": true
+        }
+      },
+      {
+        "name": "mode",
+        "type": "query",
+        "label": "Режим",
+        "datasource": {
+          "type": "prometheus",
+          "uid": "pr4-prometheus"
+        },
+        "query": {
+          "query": "label_values(pr4_run_info{suite=~\"$suite\"}, mode)",
+          "refId": "PrometheusVariableQueryEditor-VariableQuery"
+        },
+        "definition": "label_values(pr4_run_info{suite=~\"$suite\"}, mode)",
+        "refresh": 1,
+        "sort": 1,
+        "includeAll": true,
+        "multi": true,
+        "allValue": ".*",
+        "current": {
+          "text": "All",
+          "value": "$__all",
+          "selected": true
+        }
+      },
+      {
+        "name": "workload",
+        "type": "query",
+        "label": "Сценарий",
+        "datasource": {
+          "type": "prometheus",
+          "uid": "pr4-prometheus"
+        },
+        "query": {
+          "query": "label_values(pr4_run_info{suite=~\"$suite\"}, workload)",
+          "refId": "PrometheusVariableQueryEditor-VariableQuery"
+        },
+        "definition": "label_values(pr4_run_info{suite=~\"$suite\"}, workload)",
+        "refresh": 1,
+        "sort": 1,
+        "includeAll": true,
+        "multi": true,
+        "allValue": ".*",
+        "current": {
+          "text": "All",
+          "value": "$__all",
+          "selected": true
+        }
+      }
+    ]
+  },
+  "panels": [
+    {
+      "id": 1,
+      "type": "barchart",
+      "title": "Задержка p95 по прогонам",
+      "description": "Одна точка соответствует одной попытке. p95 по семантически корректным ответам.",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 10
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pr4-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "pr4_run_measurement{suite=~\"$suite\",phase=~\"$phase\",mode=~\"$mode\",workload=~\"$workload\",metric=\"p95_ms\"}",
+          "instant": true,
+          "range": false,
+          "format": "table",
+          "editorMode": "code",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pr4-prometheus"
+          }
+        }
+      ],
+      "transformations": [
+        {
+          "id": "filterFieldsByName",
+          "options": {
+            "include": {
+              "names": [
+                "run_id",
+                "Value"
+              ]
+            }
+          }
+        },
+        {
+          "id": "sortBy",
+          "options": {
+            "sort": [
+              {
+                "field": "run_id",
+                "desc": false
+              }
+            ]
+          }
+        }
+      ],
+      "options": {
+        "xField": "run_id",
+        "orientation": "vertical",
+        "showValue": "never",
+        "xTickLabelRotation": -55,
+        "tooltip": {
+          "mode": "single"
+        },
+        "legend": {
+          "showLegend": false
+        }
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "ms",
+          "min": 0,
+          "color": {
+            "mode": "thresholds"
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "blue",
+                "value": null
+              },
+              {
+                "color": "orange",
+                "value": 200
+              }
+            ]
+          }
+        },
+        "overrides": []
+      }
+    },
+    {
+      "id": 2,
+      "type": "table",
+      "title": "Метрики по каждой попытке",
+      "description": "Задержка в мс, успешная и поданная нагрузка в запросах/с, доли от 0 до 1. CPU указан в ядрах и долях квоты, память в МиБ. Имена попыток включают порядковый номер.",
+      "gridPos": {
+        "x": 0,
+        "y": 10,
+        "w": 24,
+        "h": 12
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pr4-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "pr4_run_measurement{suite=~\"$suite\",phase=~\"$phase\",mode=~\"$mode\",workload=~\"$workload\"}",
+          "instant": true,
+          "range": false,
+          "format": "table",
+          "editorMode": "code",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pr4-prometheus"
+          }
+        }
+      ],
+      "transformations": [
+        {
+          "id": "groupingToMatrix",
+          "options": {
+            "columnField": "metric",
+            "rowField": "run_id",
+            "valueField": "Value",
+            "emptyValue": "null"
+          }
+        },
+        {
+          "id": "sortBy",
+          "options": {
+            "sort": [
+              {
+                "field": "run_id\\metric",
+                "desc": false
+              }
+            ]
+          }
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      }
+    },
+    {
+      "id": 3,
+      "type": "table",
+      "title": "Статус всех попыток",
+      "description": "valid — технически валидно. quality показывает соблюдение порогов качества. Попытки с одинаковым номером блока могут включать исходную и повторную.",
+      "gridPos": {
+        "x": 0,
+        "y": 22,
+        "w": 24,
+        "h": 10
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pr4-prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "pr4_run_info{suite=~\"$suite\",phase=~\"$phase\",mode=~\"$mode\",workload=~\"$workload\"}",
+          "instant": true,
+          "range": false,
+          "format": "table",
+          "editorMode": "code",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pr4-prometheus"
+          }
+        }
+      ],
+      "transformations": [
+        {
+          "id": "filterFieldsByName",
+          "options": {
+            "include": {
+              "names": [
+                "run_id",
+                "phase",
+                "mode",
+                "workload",
+                "target_rps",
+                "attempt",
+                "status",
+                "quality"
+              ]
+            }
+          }
+        },
+        {
+          "id": "sortBy",
+          "options": {
+            "sort": [
+              {
+                "field": "run_id",
+                "desc": false
+              }
+            ]
+          }
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "extends": "experiment.json",
+  "profile": "desktop",
+  "warmup_seconds": 3,
+  "duration_seconds": 5,
+  "pilot_warmup_seconds": 2,
+  "pilot_duration_seconds": 5,
+  "io_rps": [60, 260],
+  "cpu_rps": [160],
+  "pilot_rps": [220, 260, 560],
+  "pilot_refinements": 0,
+  "resources": {
+    "sut": {"cpus": 2, "memory": "1g", "cpuset": ""},
+    "load": {"cpus": 2, "memory": "768m", "cpuset": ""},
+    "emulator": {"cpus": 1, "memory": "256m", "cpuset": ""}
+  },
+  "java_options": "-Xms128m -Xmx512m -XX:+UseG1GC -Djdk.httpclient.connectionPoolSize=2048"
+}

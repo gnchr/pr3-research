@@ -1,0 +1,68 @@
+{
+  "git_commit": "9cf7ef64807e774a2396424626fe9b24119d7a9f",
+  "git_dirty": false,
+  "image_references": {
+    "services": {
+      "sut": "pr4-java-sut:1.0.0",
+      "load": "grafana/k6:1.0.0@sha256:f21270290d702cbf0a7d6ba5d7ed100b63bcb233b558b885ed787547b3488279",
+      "emulator": "pr4-io-emulator:1.0.0",
+      "analysis": "python:3.12.11-alpine3.22@sha256:efcdfa6a6b2fd2afb9c7dfa9a5b288a6f68338b5cfdebe6b637d986067d85757"
+    },
+    "base": [
+      "maven:3.9.9-eclipse-temurin-21@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e",
+      "eclipse-temurin:21.0.8_9-jre-jammy@sha256:db1689535962d757a5adabf57387584ed543d38c0b9d1fe870123ea362ad73b0",
+      "golang:1.24.5-alpine3.22@sha256:daae04ebad0c21149979cd8e9db38f565ecefd8547cf4a591240dc1972cf1399",
+      "alpine:3.22.1@sha256:4bcff63911fcb4448bd4fdacec207030997caf25e9bea4045fa6c8c44de311d1"
+    ]
+  },
+  "images": {
+    "pr4-java-sut:1.0.0": {
+      "Id": "sha256:844916fa3ceb74c41d9a028c7c8f026928fa85804e4e277a76bef6d50eefabcc",
+      "RepoDigests": [],
+      "Os": "linux",
+      "Architecture": "arm64"
+    },
+    "grafana/k6:1.0.0@sha256:f21270290d702cbf0a7d6ba5d7ed100b63bcb233b558b885ed787547b3488279": {
+      "Id": "sha256:03ef232e1e590a8283fe827aa6ad06993c9736faa85eb4cf8e8bbe2daac0b8b9",
+      "RepoDigests": [
+        "grafana/k6@sha256:f21270290d702cbf0a7d6ba5d7ed100b63bcb233b558b885ed787547b3488279"
+      ],
+      "Os": "linux",
+      "Architecture": "arm64"
+    },
+    "pr4-io-emulator:1.0.0": {
+      "Id": "sha256:3a6d93af1cf918ede377e950a06d783fc1b2d0a8a716b07cce34120bb731468e",
+      "RepoDigests": [],
+      "Os": "linux",
+      "Architecture": "arm64"
+    },
+    "python:3.12.11-alpine3.22@sha256:efcdfa6a6b2fd2afb9c7dfa9a5b288a6f68338b5cfdebe6b637d986067d85757": {
+      "Id": "sha256:1fc903d4cc5296ff475747cbd324ea2774ef9a64ae88bb8c51cba4a57f9ff1d7",
+      "RepoDigests": [
+        "python@sha256:efcdfa6a6b2fd2afb9c7dfa9a5b288a6f68338b5cfdebe6b637d986067d85757"
+      ],
+      "Os": "linux",
+      "Architecture": "arm64"
+    }
+  },
+  "host": {
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "arch": "arm64",
+    "cpus": 8,
+    "ram_bytes": "8589934592",
+    "cpu_model": "Apple M2"
+  },
+  "docker": {
+    "ServerVersion": "27.4.0",
+    "NCPU": 8,
+    "MemTotal": 4109737984,
+    "OSType": "linux",
+    "Architecture": "aarch64",
+    "KernelVersion": "6.10.14-linuxkit",
+    "CgroupVersion": "2",
+    "Driver": "overlay2"
+  },
+  "compose_version": "2.31.0-desktop.2",
+  "jvm": "openjdk 21.0.8 2025-07-15 LTS\nOpenJDK Runtime Environment Temurin-21.0.8+9 (build 21.0.8+9-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.8+9 (build 21.0.8+9-LTS, mixed mode, sharing)",
+  "cpu_expected_digest": "48b4335d2cb0256d52f34603bde631e95236fbbbc99602088d7973987f7d96a6"
+}

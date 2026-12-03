@@ -1,0 +1,4 @@
+metric,n_a,n_b,median_a,median_b,median_b_minus_a,p_permutation,noise_pair_abs_q95
+p95_ms,5,5,106.93854970000001,107.0013027,0.06275299999998651,1.0,71.88517675
+successful_rps,5,5,60.0,60.0,0.0,1.0,0.0
+error_fraction,5,5,0.0,0.0,0.0,1.0,0.0

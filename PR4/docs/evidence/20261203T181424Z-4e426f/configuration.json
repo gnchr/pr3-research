@@ -1,0 +1,67 @@
+{
+  "profile": "desktop-replication",
+  "seed": 20261024,
+  "repetitions": 3,
+  "aa_repetitions": 0,
+  "aa_rps": 60,
+  "warmup_seconds": 3,
+  "duration_seconds": 5,
+  "pilot_warmup_seconds": 2,
+  "pilot_duration_seconds": 5,
+  "io_rps": [
+    60,
+    260
+  ],
+  "cpu_rps": [
+    160
+  ],
+  "pilot_rps": [
+    220,
+    260,
+    560
+  ],
+  "pilot_refinements": 0,
+  "scenarios": [
+    "io",
+    "cpu"
+  ],
+  "retries": 1,
+  "delay_ms": 100,
+  "cpu_iterations": 12000,
+  "upstream_timeout_ms": 1000,
+  "client_timeout_ms": 1500,
+  "preallocate_seconds": 1.6,
+  "control_preallocate_seconds": 0.4,
+  "platform_threads": 24,
+  "platform_min_threads": 8,
+  "server_connections": 4096,
+  "server_backlog": 1024,
+  "java_options": "-Xms128m -Xmx512m -XX:+UseG1GC -Djdk.httpclient.connectionPoolSize=2048",
+  "resources": {
+    "sut": {
+      "cpus": 2,
+      "memory": "1g",
+      "cpuset": ""
+    },
+    "load": {
+      "cpus": 2,
+      "memory": "768m",
+      "cpuset": ""
+    },
+    "emulator": {
+      "cpus": 1,
+      "memory": "256m",
+      "cpuset": ""
+    }
+  },
+  "p95_limit_ms": 200,
+  "error_limit": 0.01,
+  "arrival_tolerance": 0.01,
+  "stable_fraction": 0.9,
+  "control_cpu_limit": 0.8,
+  "emulator_extra_p95_ms": 25,
+  "relative_grid_step": 0.05,
+  "min_capacity_ratio": 1.15,
+  "min_bootstrap_coverage": 0.95,
+  "bootstrap_samples": 10000
+}

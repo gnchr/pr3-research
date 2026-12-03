@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="480" viewBox="0 0 1180 480">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="system-ui, sans-serif" fill="#192b3f">
+<text x="85.00" y="31.00" text-anchor="start" font-size="21">A/A · платформенные потоки</text>
+<text x="85.00" y="49.00" text-anchor="start" font-size="12">p95, мс</text>
+<line x1="85.00" y1="395.00" x2="875.00" y2="395.00" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="399.00" text-anchor="end" font-size="12">0.0</text>
+<line x1="85.00" y1="326.40" x2="875.00" y2="326.40" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="330.40" text-anchor="end" font-size="12">38.6</text>
+<line x1="85.00" y1="257.80" x2="875.00" y2="257.80" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="261.80" text-anchor="end" font-size="12">77.1</text>
+<line x1="85.00" y1="189.20" x2="875.00" y2="189.20" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="193.20" text-anchor="end" font-size="12">115.7</text>
+<line x1="85.00" y1="120.60" x2="875.00" y2="120.60" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="124.60" text-anchor="end" font-size="12">154.3</text>
+<line x1="85.00" y1="52.00" x2="875.00" y2="52.00" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="56.00" text-anchor="end" font-size="12">192.9</text>
+<line x1="85.00" y1="52.00" x2="85.00" y2="395.00" stroke="#526073" stroke-width="1"/>
+<text x="85.00" y="416.00" text-anchor="middle" font-size="14">2</text>
+<text x="172.78" y="416.00" text-anchor="middle" font-size="14">3</text>
+<text x="260.56" y="416.00" text-anchor="middle" font-size="14">4</text>
+<text x="348.33" y="416.00" text-anchor="middle" font-size="14">5</text>
+<text x="436.11" y="416.00" text-anchor="middle" font-size="14">6</text>
+<text x="523.89" y="416.00" text-anchor="middle" font-size="14">7</text>
+<text x="611.67" y="416.00" text-anchor="middle" font-size="14">8</text>
+<text x="699.44" y="416.00" text-anchor="middle" font-size="14">9</text>
+<text x="787.22" y="416.00" text-anchor="middle" font-size="14">10</text>
+<text x="875.00" y="416.00" text-anchor="middle" font-size="14">11</text>
+<polyline points="85.00,205.33 172.78,204.71 260.56,203.38 348.33,204.55 436.11,204.91 523.89,204.82 611.67,205.72 699.44,77.41 787.22,204.71 875.00,205.72" fill="none" stroke="#075da8" stroke-width="1.5"/>
+<circle cx="85.00" cy="205.33" r="2.8" fill="#075da8"/>
+<circle cx="172.78" cy="204.71" r="2.8" fill="#075da8"/>
+<circle cx="260.56" cy="203.38" r="2.8" fill="#075da8"/>
+<circle cx="348.33" cy="204.55" r="2.8" fill="#075da8"/>
+<circle cx="436.11" cy="204.91" r="2.8" fill="#075da8"/>
+<circle cx="523.89" cy="204.82" r="2.8" fill="#075da8"/>
+<circle cx="611.67" cy="205.72" r="2.8" fill="#075da8"/>
+<circle cx="699.44" cy="77.41" r="2.8" fill="#075da8"/>
+<circle cx="787.22" cy="204.71" r="2.8" fill="#075da8"/>
+<circle cx="875.00" cy="205.72" r="2.8" fill="#075da8"/>
+<line x1="889.00" y1="58.00" x2="904.00" y2="58.00" stroke="#075da8" stroke-width="3"/>
+<text x="910.00" y="62.00" text-anchor="start" font-size="11">A/A</text>
+<text x="480.00" y="440.00" text-anchor="middle" font-size="14">Порядковый номер прогона</text>
+</g></svg>

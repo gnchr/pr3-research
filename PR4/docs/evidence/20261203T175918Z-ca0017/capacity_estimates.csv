@@ -1,0 +1,3 @@
+mode,passing_target_rps,capacity_successful_rps,failing_target_rps,relative_step,status
+platform,60,60.0,260,3.3333333333333335,grid_too_coarse
+virtual,260,260.0,,,upper_boundary_missing

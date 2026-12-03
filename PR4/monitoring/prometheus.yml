@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 10s
+  scrape_timeout: 5s
+scrape_configs:
+  - job_name: pr4-runs
+    static_configs:
+      - targets: ["exports:9101"]

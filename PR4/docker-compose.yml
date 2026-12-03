@@ -1,0 +1,43 @@
+services:
+  sut:
+    build: ./sut
+    image: pr4-java-sut:1.0.0
+    environment:
+      VIRTUAL_THREADS: ${VIRTUAL_THREADS:-false}
+      UPSTREAM_URL: http://emulator:8081/delay
+      DEFAULT_TIMEOUT_MS: ${UPSTREAM_TIMEOUT_MS:-1000}
+      CPU_ITERATIONS: ${CPU_ITERATIONS:-10000}
+      PLATFORM_THREADS: ${PLATFORM_THREADS:-64}
+      PLATFORM_MIN_THREADS: ${PLATFORM_MIN_THREADS:-16}
+      SERVER_CONNECTIONS: ${SERVER_CONNECTIONS:-4096}
+      SERVER_BACKLOG: ${SERVER_BACKLOG:-1024}
+      JAVA_TOOL_OPTIONS: ${JAVA_OPTIONS:--Xms256m -Xmx1g -XX:+UseG1GC -Djdk.httpclient.connectionPoolSize=2048}
+    cpus: ${SUT_CPUS:-4}
+    mem_limit: ${SUT_MEMORY:-4g}
+    cpuset: ${SUT_CPUSET:-}
+  emulator:
+    build: ./emulator
+    image: pr4-io-emulator:1.0.0
+    environment:
+      DELAY_MS: ${DELAY_MS:-100}
+    cpus: ${EMULATOR_CPUS:-4}
+    mem_limit: ${EMULATOR_MEMORY:-4g}
+    cpuset: ${EMULATOR_CPUSET:-}
+  load:
+    image: grafana/k6:1.0.0@sha256:f21270290d702cbf0a7d6ba5d7ed100b63bcb233b558b885ed787547b3488279
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+    entrypoint: ["/bin/sh", "-c", "exec sleep infinity"]
+    cpus: ${LOAD_CPUS:-4}
+    mem_limit: ${LOAD_MEMORY:-4g}
+    cpuset: ${LOAD_CPUSET:-}
+    volumes:
+      - ./load:/work:ro
+      - ./results:/results
+  analysis:
+    image: python:3.12.11-alpine3.22@sha256:efcdfa6a6b2fd2afb9c7dfa9a5b288a6f68338b5cfdebe6b637d986067d85757
+    profiles: [tools]
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+    entrypoint: ["python", "/work/analyze.py"]
+    volumes:
+      - ./analysis:/work:ro
+      - ./results:/results

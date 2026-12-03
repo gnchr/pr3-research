@@ -1,0 +1,14 @@
+{
+  "extends": "desktop.json",
+  "profile": "ci",
+  "repetitions": 1,
+  "aa_repetitions": 0,
+  "retries": 1,
+  "scenarios": ["io"],
+  "io_rps": [30],
+  "pilot_rps": [30],
+  "warmup_seconds": 5,
+  "duration_seconds": 5,
+  "pilot_warmup_seconds": 2,
+  "pilot_duration_seconds": 5
+}

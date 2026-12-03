@@ -1,0 +1,7 @@
+{
+  "extends": "desktop.json",
+  "profile": "desktop-replication",
+  "seed": 20261024,
+  "repetitions": 3,
+  "aa_repetitions": 0
+}

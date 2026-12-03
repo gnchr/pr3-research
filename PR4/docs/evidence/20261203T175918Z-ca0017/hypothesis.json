@@ -1,0 +1,8 @@
+{
+  "status": "undetermined",
+  "required_qualities_per_level": 9,
+  "threshold_ratio": 1.15,
+  "bootstrap_coverage": null,
+  "observed_grid_ratio": 4.333333333333333,
+  "reason": "both_boundaries_required"
+}

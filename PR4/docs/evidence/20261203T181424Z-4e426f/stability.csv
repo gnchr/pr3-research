@@ -1,0 +1,7 @@
+workload,target_rps,mode,n,spearman_run_order_p95
+io,60,platform,3,0.5
+io,60,virtual,3,-0.5
+io,260,platform,3,1.0
+io,260,virtual,3,-1.0
+cpu,160,platform,3,1.0
+cpu,160,virtual,3,1.0

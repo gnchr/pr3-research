@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="480" viewBox="0 0 1180 480">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="system-ui, sans-serif" fill="#192b3f">
+<text x="85.00" y="31.00" text-anchor="start" font-size="21">IO · p95 по прогонам</text>
+<text x="85.00" y="49.00" text-anchor="start" font-size="12">p95, мс</text>
+<line x1="85.00" y1="395.00" x2="875.00" y2="395.00" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="399.00" text-anchor="end" font-size="12">0.0</text>
+<line x1="85.00" y1="326.40" x2="875.00" y2="326.40" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="330.40" text-anchor="end" font-size="12">272.7</text>
+<line x1="85.00" y1="257.80" x2="875.00" y2="257.80" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="261.80" text-anchor="end" font-size="12">545.5</text>
+<line x1="85.00" y1="189.20" x2="875.00" y2="189.20" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="193.20" text-anchor="end" font-size="12">818.2</text>
+<line x1="85.00" y1="120.60" x2="875.00" y2="120.60" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="124.60" text-anchor="end" font-size="12">1090.9</text>
+<line x1="85.00" y1="52.00" x2="875.00" y2="52.00" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="56.00" text-anchor="end" font-size="12">1363.7</text>
+<line x1="85.00" y1="52.00" x2="85.00" y2="395.00" stroke="#526073" stroke-width="1"/>
+<line x1="243.00" y1="367.82" x2="243.00" y2="366.27" stroke="#075da8" stroke-width="1"/>
+<rect x="227.00" y="366.96" width="32" height="1.00" fill="white" stroke="#075da8"/>
+<line x1="227.00" y1="367.66" x2="259.00" y2="367.66" stroke="#075da8" stroke-width="2"/>
+<text x="243.00" y="416.00" text-anchor="middle" font-size="14">1</text>
+<circle cx="231.00" cy="367.66" r="3" fill="#075da8" opacity="0.62"/>
+<circle cx="242.00" cy="367.82" r="3" fill="#075da8" opacity="0.62"/>
+<circle cx="253.00" cy="366.27" r="3" fill="#075da8" opacity="0.62"/>
+<line x1="401.00" y1="368.13" x2="401.00" y2="367.85" stroke="#c04b00" stroke-width="1"/>
+<rect x="385.00" y="367.98" width="32" height="1.00" fill="white" stroke="#c04b00"/>
+<line x1="385.00" y1="368.12" x2="417.00" y2="368.12" stroke="#c04b00" stroke-width="2"/>
+<text x="401.00" y="416.00" text-anchor="middle" font-size="14">2</text>
+<circle cx="389.00" cy="368.12" r="3" fill="#c04b00" opacity="0.62"/>
+<circle cx="400.00" cy="367.85" r="3" fill="#c04b00" opacity="0.62"/>
+<circle cx="411.00" cy="368.13" r="3" fill="#c04b00" opacity="0.62"/>
+<line x1="559.00" y1="120.84" x2="559.00" y2="77.41" stroke="#5a3b97" stroke-width="1"/>
+<rect x="543.00" y="85.82" width="32" height="21.72" fill="white" stroke="#5a3b97"/>
+<line x1="543.00" y1="94.23" x2="575.00" y2="94.23" stroke="#5a3b97" stroke-width="2"/>
+<text x="559.00" y="416.00" text-anchor="middle" font-size="14">3</text>
+<circle cx="547.00" cy="120.84" r="3" fill="#5a3b97" opacity="0.62"/>
+<circle cx="558.00" cy="94.23" r="3" fill="#5a3b97" opacity="0.62"/>
+<circle cx="569.00" cy="77.41" r="3" fill="#5a3b97" opacity="0.62"/>
+<line x1="717.00" y1="369.02" x2="717.00" y2="367.93" stroke="#157054" stroke-width="1"/>
+<rect x="701.00" y="368.15" width="32" height="1.00" fill="white" stroke="#157054"/>
+<line x1="701.00" y1="368.36" x2="733.00" y2="368.36" stroke="#157054" stroke-width="2"/>
+<text x="717.00" y="416.00" text-anchor="middle" font-size="14">4</text>
+<circle cx="705.00" cy="367.93" r="3" fill="#157054" opacity="0.62"/>
+<circle cx="716.00" cy="368.36" r="3" fill="#157054" opacity="0.62"/>
+<circle cx="727.00" cy="369.02" r="3" fill="#157054" opacity="0.62"/>
+<line x1="889.00" y1="58.00" x2="904.00" y2="58.00" stroke="#075da8" stroke-width="3"/>
+<text x="910.00" y="62.00" text-anchor="start" font-size="11">1. platform / 60 RPS</text>
+<line x1="889.00" y1="78.00" x2="904.00" y2="78.00" stroke="#c04b00" stroke-width="3"/>
+<text x="910.00" y="82.00" text-anchor="start" font-size="11">2. virtual / 60 RPS</text>
+<line x1="889.00" y1="98.00" x2="904.00" y2="98.00" stroke="#5a3b97" stroke-width="3"/>
+<text x="910.00" y="102.00" text-anchor="start" font-size="11">3. platform / 260 RPS</text>
+<line x1="889.00" y1="118.00" x2="904.00" y2="118.00" stroke="#157054" stroke-width="3"/>
+<text x="910.00" y="122.00" text-anchor="start" font-size="11">4. virtual / 260 RPS</text>
+<text x="480.00" y="440.00" text-anchor="middle" font-size="14">Конфигурация</text>
+</g></svg>

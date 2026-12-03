@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="480" viewBox="0 0 1180 480">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="system-ui, sans-serif" fill="#192b3f">
+<text x="85.00" y="31.00" text-anchor="start" font-size="21">IO · профили задержки</text>
+<text x="85.00" y="49.00" text-anchor="start" font-size="12">Медиана перцентиля по прогонам, мс</text>
+<line x1="85.00" y1="395.00" x2="875.00" y2="395.00" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="399.00" text-anchor="end" font-size="12">0.0</text>
+<line x1="85.00" y1="326.40" x2="875.00" y2="326.40" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="330.40" text-anchor="end" font-size="12">284.3</text>
+<line x1="85.00" y1="257.80" x2="875.00" y2="257.80" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="261.80" text-anchor="end" font-size="12">568.5</text>
+<line x1="85.00" y1="189.20" x2="875.00" y2="189.20" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="193.20" text-anchor="end" font-size="12">852.8</text>
+<line x1="85.00" y1="120.60" x2="875.00" y2="120.60" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="124.60" text-anchor="end" font-size="12">1137.1</text>
+<line x1="85.00" y1="52.00" x2="875.00" y2="52.00" stroke="#dce4ec" stroke-width="1"/>
+<text x="75.00" y="56.00" text-anchor="end" font-size="12">1421.3</text>
+<line x1="85.00" y1="52.00" x2="85.00" y2="395.00" stroke="#526073" stroke-width="1"/>
+<text x="85.00" y="416.00" text-anchor="middle" font-size="14">50</text>
+<text x="810.51" y="416.00" text-anchor="middle" font-size="14">95</text>
+<text x="875.00" y="416.00" text-anchor="middle" font-size="14">99</text>
+<polyline points="85.00,369.92 810.51,368.77 875.00,365.88" fill="none" stroke="#075da8" stroke-width="1.5"/>
+<circle cx="85.00" cy="369.92" r="2.8" fill="#075da8"/>
+<circle cx="810.51" cy="368.77" r="2.8" fill="#075da8"/>
+<circle cx="875.00" cy="365.88" r="2.8" fill="#075da8"/>
+<polyline points="85.00,369.92 810.51,369.21 875.00,368.52" fill="none" stroke="#c04b00" stroke-width="1.5"/>
+<circle cx="85.00" cy="369.92" r="2.8" fill="#c04b00"/>
+<circle cx="810.51" cy="369.21" r="2.8" fill="#c04b00"/>
+<circle cx="875.00" cy="368.52" r="2.8" fill="#c04b00"/>
+<polyline points="85.00,185.34 810.51,106.43 875.00,77.41" fill="none" stroke="#5a3b97" stroke-width="1.5"/>
+<circle cx="85.00" cy="185.34" r="2.8" fill="#5a3b97"/>
+<circle cx="810.51" cy="106.43" r="2.8" fill="#5a3b97"/>
+<circle cx="875.00" cy="77.41" r="2.8" fill="#5a3b97"/>
+<polyline points="85.00,370.45 810.51,369.44 875.00,366.57" fill="none" stroke="#157054" stroke-width="1.5"/>
+<circle cx="85.00" cy="370.45" r="2.8" fill="#157054"/>
+<circle cx="810.51" cy="369.44" r="2.8" fill="#157054"/>
+<circle cx="875.00" cy="366.57" r="2.8" fill="#157054"/>
+<line x1="889.00" y1="58.00" x2="904.00" y2="58.00" stroke="#075da8" stroke-width="3"/>
+<text x="910.00" y="62.00" text-anchor="start" font-size="11">platform / 60 RPS</text>
+<line x1="889.00" y1="78.00" x2="904.00" y2="78.00" stroke="#c04b00" stroke-width="3"/>
+<text x="910.00" y="82.00" text-anchor="start" font-size="11">virtual / 60 RPS</text>
+<line x1="889.00" y1="98.00" x2="904.00" y2="98.00" stroke="#5a3b97" stroke-width="3"/>
+<text x="910.00" y="102.00" text-anchor="start" font-size="11">platform / 260 RPS</text>
+<line x1="889.00" y1="118.00" x2="904.00" y2="118.00" stroke="#157054" stroke-width="3"/>
+<text x="910.00" y="122.00" text-anchor="start" font-size="11">virtual / 260 RPS</text>
+<text x="480.00" y="440.00" text-anchor="middle" font-size="14">Перцентиль</text>
+</g></svg>
